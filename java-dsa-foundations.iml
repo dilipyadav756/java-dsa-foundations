@@ -11,9 +11,9 @@
       <sourceFolder url="file://$MODULE_DIR$/MONTH 1/Collection" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/String/string" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/DSA/String" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/MONTH 1/string" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/DSA/SEARCHING" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/DSA/Hashing" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MONTH 1/java_advance_topic" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
