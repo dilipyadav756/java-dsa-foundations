@@ -3,7 +3,17 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/LINKED list" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/MONTH 1/week-1-oops" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DSA/LINKED LIST" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MONTH 1/week 2" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MONTH 1/patternprinting" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MONTH 1/Collection" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/String/string" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DSA/String" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/MONTH 1/string" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DSA/SEARCHING" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/DSA/Hashing" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
